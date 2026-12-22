@@ -145,15 +145,6 @@ Create the following file:
 ```text
 .streamlit/secrets.toml
 ```
-
-Add your own Supabase project credentials:
-
-```toml
-[supabase]
-url = "YOUR_SUPABASE_PROJECT_URL"
-anon_key = "YOUR_SUPABASE_PUBLISHABLE_KEY"
-```
-
 Do not commit this file to GitHub.
 
 Email notification settings are optional. If required, they can be configured separately:
@@ -216,18 +207,6 @@ Scalora-Web/
 | `visitor_counter.sql` | SQL setup for the Supabase visitor counter |
 | `.gitignore` | Files and directories excluded from Git |
 
-## Supabase Visitor Counter Setup
-
-The application uses Supabase to maintain a persistent visitor counter.
-
-To configure it:
-
-1. Create a Supabase project.
-2. Open the Supabase SQL Editor.
-3. Execute the SQL statements in `visitor_counter.sql`.
-4. Configure the project URL and publishable key in Streamlit secrets.
-
-The visitor counter uses a database function to increment the visit count while restricting direct table access.
 
 ## Deployment
 
@@ -254,7 +233,7 @@ Streamlit Cloud installs the dependencies listed in `requirements.txt`.
 
 ## Related Project
 
-**Scalora — Python Numerical Optimization Package**
+**Scalora — One-dimensional optimization solvers with iteration tables and plots**
 
 The web application is the interactive frontend for the separately distributed Python package.
 
