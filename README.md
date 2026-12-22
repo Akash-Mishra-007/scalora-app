@@ -6,23 +6,17 @@
 
 <p align="center">
   <a href="https://pypi.org">
-    <img src="https://shields.io" alt="PyPI Version">
+    <img src="https://img.shields.io/pypi/v/Scalora?color=blue&label=PyPI%20Package" alt="PyPI Version">
   </a>
-  <img src="https://shields.io" alt="Python">
-  <img src="https://shields.io" alt="Streamlit">
-  <img src="https://shields.io" alt="Project Status">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B" alt="Streamlit">
+  <img src="https://1. img.shields.io/badge/Status-Active-success" alt="Project Status">
 </p>
 
 <p align="center">
   <a href="https://streamlit.app"><strong>Launch Live Web App</strong></a> •
   <a href="https://pypi.org"><strong>Scalora on PyPI</strong></a>
 </p>
-
-<p align="center">
-  <a href="https://streamlit.app"><strong>Launch Live Web App</strong></a> •
-  <a href="https://pypi.org"><strong>Scalora on PyPI</strong></a>
-</p>
-
 
 ---
 
