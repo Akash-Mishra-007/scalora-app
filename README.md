@@ -5,9 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://streamlit.app">
-    <img src="https://shields.io" alt="Live App">
-  </a>
   <a href="https://pypi.org">
     <img src="https://shields.io" alt="PyPI Version">
   </a>
