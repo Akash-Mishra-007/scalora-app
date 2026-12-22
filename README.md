@@ -41,7 +41,6 @@ The project aims to bridge the gap between mathematical theory and computational
 - **Iteration Tables:** Examine the iterative calculations and convergence behaviour.
 - **Interactive Visualizations:** Explore objective functions and optimization results through Plotly visualizations.
 - **Error Analysis:** Visualize numerical error and convergence behaviour where supported by the selected method.
-- **Persistent Visitor Counter:** Track application visits using Supabase.
 - **Suggestion System:** Submit feedback and suggestions through the integrated Formspree workflow.
 - **Dark Interface:** A customized dark theme designed for a consistent user experience.
 
@@ -56,7 +55,6 @@ The project aims to bridge the gap between mathematical theory and computational
 | SymPy | Symbolic mathematical expressions |
 | Pandas | Tabular data and iteration results |
 | Plotly | Interactive visualizations |
-| Supabase | Persistent visitor counter |
 | Formspree | Suggestion and feedback submissions |
 
 ## Scalora Python Package
@@ -114,7 +112,7 @@ git clone https://github.com/Akash-Mishra-007/Scalora-Web.git
 ### 2. Navigate to the project directory
 
 ```bash
-cd Scalora-Web
+cd scalora_web
 ```
 
 ### 3. Create a virtual environment
@@ -181,9 +179,10 @@ http://localhost:8501
 ## Project Structure
 
 ```text
-Scalora-Web/
+scalora_web/
 │
 ├── Home.py
+├── home_page.py
 │
 ├── pages/
 │   └── 1_Optimizer.py
@@ -206,7 +205,6 @@ Scalora-Web/
 | `.streamlit/config.toml` | Streamlit theme and application configuration |
 | `.streamlit/secrets.toml` | Local application credentials (not committed) |
 | `requirements.txt` | Python dependencies |
-| `visitor_counter.sql` | SQL setup for the Supabase visitor counter |
 | `.gitignore` | Files and directories excluded from Git |
 
 
@@ -228,8 +226,7 @@ The application can be deployed using **Streamlit Community Cloud**.
    Home.py
    ```
 
-8. Configure the required Supabase credentials under **App Settings → Secrets**.
-9. Deploy the application.
+8. Deploy the application.
 
 Streamlit Cloud installs the dependencies listed in `requirements.txt`.
 
