@@ -1,0 +1,6 @@
+streamlit
+requests
+numpy
+plotly
+sympy
+Scalora==0.2.1
