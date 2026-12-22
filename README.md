@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://streamlit.app">
+  <a href="https://scalora.streamlit.app/">
     <img src="https://img.shields.io/badge/Live%20App-Launch%20Scalora-FF4B4B?logo=streamlit&logoColor=white" alt="Launch Live Web App">
   </a>
-  <a href="https://pypi.org">
+  <a href="https://pypi.org/project/Scalora/">
     <img src="https://img.shields.io/pypi/v/Scalora?color=blue&label=PyPI%20Package" alt="Scalora on PyPI">
   </a>
 </p>
