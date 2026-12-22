@@ -218,7 +218,7 @@ The application can be deployed using **Streamlit Community Cloud**.
 2. Visit [Streamlit Community Cloud](https://share.streamlit.io/).
 3. Sign in using your GitHub account.
 4. Select **Create app**.
-5. Choose the `Scalora-Web` repository.
+5. Choose the `scalora-app` repository.
 6. Select the `main` branch.
 7. Set the main file path to:
 
