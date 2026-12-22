@@ -1,4 +1,3 @@
-
 # Scalora — Numerical Optimization Web Application
 
 <p align="center">
@@ -6,12 +5,20 @@
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/Scalora/">
-    <img src="https://img.shields.io/pypi/v/Scalora?color=blue&label=PyPI%20Package" alt="PyPI Version">
+  <a href="https://streamlit.app">
+    <img src="https://shields.io" alt="Live App">
   </a>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
-  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Status-Active-success" alt="Project Status">
+  <a href="https://pypi.org">
+    <img src="https://shields.io" alt="PyPI Version">
+  </a>
+  <img src="https://shields.io" alt="Python">
+  <img src="https://shields.io" alt="Streamlit">
+  <img src="https://shields.io" alt="Project Status">
+</p>
+
+<p align="center">
+  <a href="https://streamlit.app"><strong>Launch Live Web App</strong></a> •
+  <a href="https://pypi.org"><strong>Scalora on PyPI</strong></a>
 </p>
 
 ---
@@ -69,7 +76,7 @@ Example:
 import Scalora as sc
 
 # Initialize the Golden Search Method
-solver = sc.Golden_Search_Method()
+solver = sc.Golden_Search_Optimizer()
 
 # Solve a numerical optimization problem
 solver.solve(
@@ -237,8 +244,9 @@ Streamlit Cloud installs the dependencies listed in `requirements.txt`.
 
 The web application is the interactive frontend for the separately distributed Python package.
 
-- **PyPI:** https://pypi.org/project/Scalora/
-- **GitHub Repository:** https://github.com/Akash-Mishra-007/Scalora-Web
+- **Live Web App:** https://scalora.streamlit.app/
+- **PyPI Package:** https://pypi.org/project/Scalora/
+
 
 ## Author
 
