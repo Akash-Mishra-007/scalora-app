@@ -10,12 +10,16 @@
   </a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python">
   <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B" alt="Streamlit">
-  <img src="https://1. img.shields.io/badge/Status-Active-success" alt="Project Status">
+  <img src="https://img.shields.io/badge/Status-Active-success" alt="Project Status">
 </p>
 
 <p align="center">
-  <a href="https://streamlit.app"><strong>Launch Live Web App</strong></a> •
-  <a href="https://pypi.org"><strong>Scalora on PyPI</strong></a>
+  <a href="https://streamlit.app">
+    <img src="https://img.shields.io/badge/Live%20App-Launch%20Scalora-FF4B4B?logo=streamlit&logoColor=white" alt="Launch Live Web App">
+  </a>
+  <a href="https://pypi.org">
+    <img src="https://img.shields.io/pypi/v/Scalora?color=blue&label=PyPI%20Package" alt="Scalora on PyPI">
+  </a>
 </p>
 
 ---
@@ -142,8 +146,6 @@ pip install -r requirements.txt
 
 ### 6. Configure application secrets
 
-The application uses Streamlit secrets for its Supabase visitor counter.
-
 Create the following file:
 
 ```text
@@ -190,11 +192,7 @@ Scalora-Web/
 │   ├── config.toml
 │   └── secrets.toml
 │
-├── Streamlit/
-│   └── config.toml
-│
 ├── requirements.txt
-├── visitor_counter.sql
 ├── .gitignore
 └── README.md
 ```
