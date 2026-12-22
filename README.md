@@ -18,6 +18,12 @@
   <a href="https://pypi.org"><strong>Scalora on PyPI</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://streamlit.app"><strong>Launch Live Web App</strong></a> •
+  <a href="https://pypi.org"><strong>Scalora on PyPI</strong></a>
+</p>
+
+
 ---
 
 ## Overview
